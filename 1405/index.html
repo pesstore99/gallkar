@@ -43,7 +43,15 @@ body{font:13px/1.55 "Courier New",monospace;display:flex;flex-direction:column;o
 #btn-hen,#payload-select,#btn-log{display:none!important}
 #msg,#out{display:none!important}
 </style>
-</head>
+<style id="pesstore-theme">
+body{background:linear-gradient(135deg,#120830 0%,#062850 100%)!important;color:#fff!important;font-family:Arial,sans-serif!important}
+button,.host-button,.btn,input[type=button]{background:rgba(255,255,255,.12)!important;color:#fff!important;border:1px solid rgba(255,255,255,.35)!important;border-radius:18px!important;box-shadow:0 8px 32px rgba(0,0,0,.35)!important;backdrop-filter:blur(8px)}
+button:hover,.host-button:hover{background:rgba(124,58,237,.45)!important}
+h1,h2,h3,.page-title{color:#fff!important;text-shadow:0 0 18px rgba(14,165,233,.8)}
+a{color:#7dd3fc!important}
+footer,.hue{color:#7dd3fc!important;text-shadow:0 0 14px #0ea5e9,0 0 28px #7c3aed!important}
+.yellow{color:#c4b5fd!important}
+</style></head>
 <body>
 <div id="hdr">
   <b>Exlpo</b>
@@ -52,7 +60,7 @@ body{font:13px/1.55 "Courier New",monospace;display:flex;flex-direction:column;o
 </div>
 <div id="bar"><i id="fill"></i></div>
 <div id="log"></div>
-<div id="foot">Karo</div>
+<div id="foot">PESSTORE</div>
 <select id="payload-select" disabled><option value="goldhen" selected>GoldHEN</option></select>
 <button id="btn-hen" type="button" disabled>GOLDHEN</button>
 <a id="btn-log" href="results.log">LOG</a>

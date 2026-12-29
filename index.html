@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Karo Host For PS4 (5.05 - 14.05) & PS5 (3.xx - 14.42)</title>
+<title>PESSTORE Host For PS4 (5.05 - 14.05) & PS5 (3.xx - 14.42)</title>
 <style>
 body {
   position:relative;
@@ -130,10 +130,18 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 });
 </script>
-</head>
+<style id="pesstore-theme">
+body{background:linear-gradient(135deg,#120830 0%,#062850 100%)!important;color:#fff!important;font-family:Arial,sans-serif!important}
+button,.host-button,.btn,input[type=button]{background:rgba(255,255,255,.12)!important;color:#fff!important;border:1px solid rgba(255,255,255,.35)!important;border-radius:18px!important;box-shadow:0 8px 32px rgba(0,0,0,.35)!important;backdrop-filter:blur(8px)}
+button:hover,.host-button:hover{background:rgba(124,58,237,.45)!important}
+h1,h2,h3,.page-title{color:#fff!important;text-shadow:0 0 18px rgba(14,165,233,.8)}
+a{color:#7dd3fc!important}
+footer,.hue{color:#7dd3fc!important;text-shadow:0 0 14px #0ea5e9,0 0 28px #7c3aed!important}
+.yellow{color:#c4b5fd!important}
+</style></head>
 <body>
 <span id="date"></span><span id="clock"></span>
-<h1 class="page-title">Karo Host For PS4 (5.05 - 14.05) & PS5 (3.xx - 14.42)</h1>
+<h1 class="page-title">PESSTORE Host For PS4 (5.05 - 14.05) & PS5 (3.xx - 14.42)</h1>
 <h1 id="msgs2">Status</h1>
 
 <div id="platform-menu" class="platform-menu">
@@ -151,8 +159,8 @@ document.addEventListener('DOMContentLoaded', () => {
 <div id="main-menu" class="host-menu">
   <div class="section-title">Quick Tools</div>
   <div class="quick-tools"><a href="copych/index.html" class="host-link" data-description="Copy Cheat For 505 &amp; 672 &amp; 702 &amp; 755 &amp; 900"><button class="host-button" style="color:yellow"><b>Copy Cheat</b></button></a>
-<!--<a href="https://karo218.ir/espweb/index.html" class="host-link" data-description="Karo WEB ESP For 505 &amp; 672 &amp; 702 &amp; 755 &amp; 900"><button class="host-button" style="color:green"><b>WEB ESP</b></button></a>-->
-<a href="http://karo218.ir/plsender/index.html" class="host-link" data-description="PS4 Payload Sender for FW (4.xx - 14.05)"><button class="host-button" style="color:green"><b>PLSender</b></button></a>
+<!---->
+
 <a href="binloader/index.html" class="host-link" data-description="Binloader For 505 &amp; 672 &amp; 702 &amp; 755 &amp; 900"><button class="host-button" style="color:yellow"><b>Binloader</b></button></a></div>
   <div class="section-title">Firmware Groups</div>
   <div class="firmware-groups"><button class="host-button group-button" data-description="Open 5.05 firmware group" onclick="showGroup('fw-5.05')"><b>5.05 Group</b></button>
@@ -172,66 +180,66 @@ document.addEventListener('DOMContentLoaded', () => {
 <br><small style="font-size:20px;text-align:center;color:#A8F0AE">PS4: 9.00–14.02 nexHEN</small></button></a>
 </div>
 <div class="other-tools">
-<a href="g2all/index.html" class="host-link" data-description="Karo Host Auto Exploit GoldHen PS4 5.05 &amp; 6.72 &amp; 7.XX - 14.02 FW Pro"><button class="host-button" style="color:yellow"><b>G2AllPro</b></button></a>
-<a href="http://karo218.ir/PS4TRAINER/index.html" class="host-link" data-description="PS4Trainer Offline"><button class="host-button" style='width: 470px;height: 50px;font-size:22px;text-align:center;background-color:#0B0B61;color:white'><b>PS4Trainer Offline (27.01.2024)</b></button></a>
-<a href="n2all/index.html" class="host-link" data-description="Karo Host Auto Exploit nexHEN PS4 5.05 &amp; 6.72 &amp; 7.XX - 14.02 FW Pro"><button class="host-button" style="color:#9292F6"><b>N2AllPro</b></button></a>
+<a href="g2all/index.html" class="host-link" data-description="PESSTORE Host Auto Exploit GoldHen PS4 5.05 &amp; 6.72 &amp; 7.XX - 14.02 FW Pro"><button class="host-button" style="color:yellow"><b>G2AllPro</b></button></a>
+
+<a href="n2all/index.html" class="host-link" data-description="PESSTORE Host Auto Exploit nexHEN PS4 5.05 &amp; 6.72 &amp; 7.XX - 14.02 FW Pro"><button class="host-button" style="color:#9292F6"><b>N2AllPro</b></button></a>
 <div class="flex-break"></div>
-<a href="restore/index.html" class="host-link" data-description="Restore Hosts to Users Guide by Karo For 505 &amp; 672 &amp; 702 &amp; 755 &amp; 900"><button class="host-button" style="width:300px;height:50px;font-size:22px;text-align:center;color:yellow"><b>Restore Host</b></button></a>
-<a href="restore2/index.html" class="host-link" data-description="Restore PS4Trainer Offline to Users Guide by Karo For 505 &amp; 672 &amp; 702 &amp; 755 &amp; 900"><button class="host-button" style="width:300px;height:50px;font-size:22px;text-align:center;color:yellow"><b>Restore PS4Trainer Offline</b></button></a>
-<a href="http://karo218.ir/esp/index.html" class="host-link" data-description="Restore ESP hosts (ps4trainer+goldhen+webrte+binloader) to Users Guide by Karo For All FW"><button class="host-button" style="width:300px;height:50px;font-size:22px;text-align:center;color:yellow"><b>Restore ESP Hosts</b></button></a></div>
+<a href="restore/index.html" class="host-link" data-description="Restore Hosts to Users Guide by PESSTORE For 505 &amp; 672 &amp; 702 &amp; 755 &amp; 900"><button class="host-button" style="width:300px;height:50px;font-size:22px;text-align:center;color:yellow"><b>Restore Host</b></button></a>
+<a href="restore2/index.html" class="host-link" data-description="Restore PS4Trainer Offline to Users Guide by PESSTORE For 505 &amp; 672 &amp; 702 &amp; 755 &amp; 900"><button class="host-button" style="width:300px;height:50px;font-size:22px;text-align:center;color:yellow"><b>Restore PS4Trainer Offline</b></button></a>
+</div>
 </div>
 
 
 <section id="fw-5.05" class="group-page" hidden>
   <button class="host-button back-button" onclick="showMain()"><b>Back to Menu</b></button>
   <h2 class="group-title">5.05</h2>
-  <div class="group-items"><a href="505/index.html" class="host-link" data-description="Karo Host For 505"><button class="host-button" style="color:white"><b>5.05 old</b></button></a>
-<a href="505Gold/index.html" class="host-link" data-description="Karo Host Gold For 505"><button class="host-button" style="color:yellow"><b>5.05 Gold</b></button></a>
-<a href="Goldhen505/index.html" class="host-link" data-description="Karo Host Goldhen V2.4b18.2 For 505"><button class="host-button" style="color:yellow"><b>Goldhen505</b></button></a>
-<a href="http://karo218.ir/esp505tr/index.html" class="host-link" data-description="ESP host (ps4trainer + goldhen + webrte + binloader) Host For 505"><button class="host-button" style="color:white"><b>ESP505tr</b></button></a></div>
+  <div class="group-items"><a href="505/index.html" class="host-link" data-description="PESSTORE Host For 505"><button class="host-button" style="color:white"><b>5.05 old</b></button></a>
+<a href="505Gold/index.html" class="host-link" data-description="PESSTORE Host Gold For 505"><button class="host-button" style="color:yellow"><b>5.05 Gold</b></button></a>
+<a href="Goldhen505/index.html" class="host-link" data-description="PESSTORE Host Goldhen V2.4b18.2 For 505"><button class="host-button" style="color:yellow"><b>Goldhen505</b></button></a>
+</div>
 </section>
 <section id="fw-6.72" class="group-page" hidden>
   <button class="host-button back-button" onclick="showMain()"><b>Back to Menu</b></button>
   <h2 class="group-title">6.72</h2>
-  <div class="group-items"><a href="672/index.html" class="host-link" data-description="Karo Host Manual Exploit Full Cache and Compressed version For 672"><button class="host-button" style="color:green"><b>6.72</b></button></a>
-<a href="672A/index.html" class="host-link" data-description="Karo Host Auto Exploit Full Cache and Compressed version For 672"><button class="host-button" style="color:green"><b>6.72A</b></button></a>
-<a href="672L/index.html" class="host-link" data-description="Karo Host Light For 672"><button class="host-button" style="color:white"><b>6.72L</b></button></a>
-<a href="Goldhen672/index.html" class="host-link" data-description="Karo Host Goldhen V2.4b18.9 For 672"><button class="host-button" style="color:yellow"><b>Goldhen672</b></button></a>
-<a href="http://karo218.ir/esp672tr/index.html" class="host-link" data-description="ESP host (ps4trainer + goldhen + webrte + binloader) Host For 672"><button class="host-button" style="color:white"><b>ESP672tr</b></button></a></div>
+  <div class="group-items"><a href="672/index.html" class="host-link" data-description="PESSTORE Host Manual Exploit Full Cache and Compressed version For 672"><button class="host-button" style="color:green"><b>6.72</b></button></a>
+<a href="672A/index.html" class="host-link" data-description="PESSTORE Host Auto Exploit Full Cache and Compressed version For 672"><button class="host-button" style="color:green"><b>6.72A</b></button></a>
+<a href="672L/index.html" class="host-link" data-description="PESSTORE Host Light For 672"><button class="host-button" style="color:white"><b>6.72L</b></button></a>
+<a href="Goldhen672/index.html" class="host-link" data-description="PESSTORE Host Goldhen V2.4b18.9 For 672"><button class="host-button" style="color:yellow"><b>Goldhen672</b></button></a>
+</div>
 </section>
 <section id="fw-7.02" class="group-page" hidden>
   <button class="host-button back-button" onclick="showMain()"><b>Back to Menu</b></button>
   <h2 class="group-title">7.02</h2>
-  <div class="group-items"><a href="702/index.html" class="host-link" data-description="Karo New Host Auto Exploit and Compressed New Webkit PSFree version For 702"><button class="host-button" style="color:green"><b>7.02</b></button></a>
-<a href="702L/index.html" class="host-link" data-description="Karo Host For 702 New Webkit PSFree Light version"><button class="host-button" style="color:white"><b>7.02L</b></button></a>
-<a href="http://karo218.ir/702Gold/index.html" class="host-link" data-description="Karo Host Gold New Webkit PSFree with payload sender For 702"><button class="host-button" style="color:yellow"><b>7.02 Gold</b></button></a>
-<a href="G702/index.html" class="host-link" data-description="Karo Host Goldhen V2.3 with New Webkit PSFree For 700 - 702"><button class="host-button" style="color:yellow"><b>Goldhen702</b></button></a>
-<a href="http://karo218.ir/esp702tr/index.html" class="host-link" data-description="ESP host (ps4trainer + goldhen + webrte + binloader) Host For 702"><button class="host-button" style="color:white"><b>ESP702tr</b></button></a></div>
+  <div class="group-items"><a href="702/index.html" class="host-link" data-description="PESSTORE New Host Auto Exploit and Compressed New Webkit PSFree version For 702"><button class="host-button" style="color:green"><b>7.02</b></button></a>
+<a href="702L/index.html" class="host-link" data-description="PESSTORE Host For 702 New Webkit PSFree Light version"><button class="host-button" style="color:white"><b>7.02L</b></button></a>
+
+<a href="G702/index.html" class="host-link" data-description="PESSTORE Host Goldhen V2.3 with New Webkit PSFree For 700 - 702"><button class="host-button" style="color:yellow"><b>Goldhen702</b></button></a>
+</div>
 </section>
 <section id="fw-7.55" class="group-page" hidden>
   <button class="host-button back-button" onclick="showMain()"><b>Back to Menu</b></button>
   <h2 class="group-title">7.55</h2>
-  <div class="group-items"><a href="755/index.html" class="host-link" data-description="Karo Host Auto Exploit and Compressed New Webkit PSFree version For 75X"><button class="host-button" style="color:green"><b>7.55</b></button></a>
-<a href="755L/index.html" class="host-link" data-description="Karo Host For 75X New Webkit PSFree Light version"><button class="host-button" style="color:white"><b>7.55L</b></button></a>
-<a href="http://karo218.ir/755Gold/index.html" class="host-link" data-description="Karo Host Gold New Webkit PSFree with payload sender For 75X"><button class="host-button" style="color:yellow"><b>7.55 Gold</b></button></a>
-<a href="G755/index.html" class="host-link" data-description="Karo Host Goldhen 2.3 For 755 New Webkit PSFree"><button class="host-button" style="color:yellow"><b>Goldhen755</b></button></a>
-<a href="http://karo218.ir/esp755tr/index.html" class="host-link" data-description="ESP host (ps4trainer + goldhen + webrte + binloader) Host For 755"><button class="host-button" style="color:white"><b>ESP755tr</b></button></a></div>
+  <div class="group-items"><a href="755/index.html" class="host-link" data-description="PESSTORE Host Auto Exploit and Compressed New Webkit PSFree version For 75X"><button class="host-button" style="color:green"><b>7.55</b></button></a>
+<a href="755L/index.html" class="host-link" data-description="PESSTORE Host For 75X New Webkit PSFree Light version"><button class="host-button" style="color:white"><b>7.55L</b></button></a>
+
+<a href="G755/index.html" class="host-link" data-description="PESSTORE Host Goldhen 2.3 For 755 New Webkit PSFree"><button class="host-button" style="color:yellow"><b>Goldhen755</b></button></a>
+</div>
 </section>
 <section id="fw-9.00" class="group-page" hidden>
   <button class="host-button back-button" onclick="showMain()"><b>Back to Menu</b></button>
   <h2 class="group-title">9.00</h2>
-  <div class="group-items"><a href="900L/index.html" class="host-link" data-description="Karo Host Auto Explot Light + New Webkit PSFree For 900"><button class="host-button" style="color:yellow"><b>9.00L</b></button></a>
-<a href="900NM/index.html" class="host-link" data-description="Karo Host Manual Exploit Full Cache and New Webkit PSFree + Compressed version For 900"><button class="host-button" style="color:green"><b>9.00NM</b></button></a>
-<a href="900New/index.html" class="host-link" data-description="Karo Host Auto Exploit Compressed + New Webkit PSFree Version 9.00 fw"><button class="host-button" style="color:green"><b>9.00 New</b></button></a>
-<a href="G900/index.html" class="host-link" data-description="Karo Host auto Exploit + Goldhen V2.4b18.9 + New Webkit PSFree For 900"><button class="host-button" style="color:yellow"><b>Goldhen900</b></button></a>
-<a href="http://karo218.ir/esp900tr/index.html" class="host-link" data-description="ESP host (ps4trainer + goldhen + webrte + binloader) Host For 900"><button class="host-button" style="color:white"><b>ESP900tr</b></button></a></div>
+  <div class="group-items"><a href="900L/index.html" class="host-link" data-description="PESSTORE Host Auto Explot Light + New Webkit PSFree For 900"><button class="host-button" style="color:yellow"><b>9.00L</b></button></a>
+<a href="900NM/index.html" class="host-link" data-description="PESSTORE Host Manual Exploit Full Cache and New Webkit PSFree + Compressed version For 900"><button class="host-button" style="color:green"><b>9.00NM</b></button></a>
+<a href="900New/index.html" class="host-link" data-description="PESSTORE Host Auto Exploit Compressed + New Webkit PSFree Version 9.00 fw"><button class="host-button" style="color:green"><b>9.00 New</b></button></a>
+<a href="G900/index.html" class="host-link" data-description="PESSTORE Host auto Exploit + Goldhen V2.4b18.9 + New Webkit PSFree For 900"><button class="host-button" style="color:yellow"><b>Goldhen900</b></button></a>
+</div>
 </section>
 
 </div>
 
 <div class="content">
   <span class="yellow">Designed, Ported and Compiled by :</span>&nbsp;&nbsp;
-  <span class="hue">Karo Sharifi</span>
+  <span class="hue">PESSTORE</span>
 </div>
 </body>
 </html>
